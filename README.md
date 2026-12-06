@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="Virtual File System cover" width="100%" />
+<img src="assets/Virtual-File-System-cover-rounded.png" alt="Virtual File System cover" width="100%" />
 
 # Virtual File System
 
